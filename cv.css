@@ -282,6 +282,17 @@
     font-style: italic;
 }
 
+.cv-entry-summary {
+    color: var(--cv-text-sec);
+    font-size: 0.78rem;
+    line-height: 1.45;
+}
+
+.cv-entry-compact {
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.7rem;
+}
+
         /* ===== CV TAGS ===== */
         .cv-tags {
             display: flex;
@@ -469,7 +480,13 @@
         }
 
         /* ===== PRINT ===== */
+        @page {
+            size: A4;
+            margin: 10mm;
+        }
+
         @media print {
+            html { font-size: 11px; }
             body { background: #fff; color: #111; }
 
             .cv-topbar { display: none !important; }
@@ -482,6 +499,7 @@
                 box-shadow: none;
                 max-width: 100%;
                 background: #fff;
+                overflow: visible;
             }
 
             .cv-header {
@@ -510,6 +528,11 @@
                 grid-template-columns: 260px 1fr;
             }
 
+            .cv-sidebar { padding: 1rem; }
+            .cv-main { padding: 1rem 1.25rem; }
+            .cv-section { margin-bottom: 0.8rem; padding: 0.6rem; }
+            .cv-entry { margin-bottom: 0.65rem; padding-bottom: 0.55rem; }
+
             .cv-section-title {
                 color: #00aaff;
                 border-bottom-color: #ddd;
@@ -536,5 +559,12 @@
                 color: #999;
             }
 
-            .cv-card, .cv-project { page-break-inside: avoid; }
+            .cv-section-title,
+            .cv-entry,
+            .cv-project,
+            .cv-skill-group,
+            .cv-lang {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
         }

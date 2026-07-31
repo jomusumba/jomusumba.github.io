@@ -3,7 +3,7 @@ import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const pages = ['index.html', 'cv.html', 'labs.html', '404.html', 'confidentialite.html'];
+const pages = ['index.html', 'cv.html', 'cv-ats.html', 'labs.html', '404.html', 'confidentialite.html'];
 const errors = [];
 
 for (const page of pages) {

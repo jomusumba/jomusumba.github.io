@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+
+:root {
+    color-scheme: light;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #171717;
+    background: #e9ecef;
+}
+
+body { margin: 0; line-height: 1.4; }
+
+.ats-actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0.75rem;
+    background: #151515;
+}
+
+.ats-actions a,
+.ats-actions button {
+    padding: 0.55rem 1rem;
+    border: 1px solid #168fd1;
+    border-radius: 6px;
+    background: #168fd1;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.ats-page {
+    width: min(210mm, calc(100% - 2rem));
+    margin: 1rem auto;
+    padding: 15mm 17mm;
+    background: white;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+header { border-bottom: 2px solid #168fd1; padding-bottom: 0.75rem; }
+h1 { margin: 0; font-size: 2rem; letter-spacing: 0.02em; }
+.ats-title { margin: 0.25rem 0; color: #075f91; font-weight: 700; }
+header p { margin: 0.15rem 0; font-size: 0.86rem; }
+section { margin-top: 1.05rem; }
+h2 { margin: 0 0 0.45rem; padding-bottom: 0.2rem; border-bottom: 1px solid #bbb; color: #075f91; font-size: 1.1rem; text-transform: uppercase; }
+h3 { margin: 0; font-size: 0.96rem; }
+p { margin: 0.25rem 0; font-size: 0.88rem; }
+article { margin-bottom: 0.7rem; break-inside: avoid; }
+.ats-meta { color: #555; font-size: 0.8rem; }
+.ats-note { color: #555; font-size: 0.75rem; font-style: italic; }
+ul { margin: 0.3rem 0 0.2rem; padding-left: 1.2rem; }
+li { margin-bottom: 0.15rem; font-size: 0.86rem; }
+footer { margin-top: 1rem; padding-top: 0.5rem; border-top: 1px solid #bbb; color: #666; font-size: 0.75rem; text-align: right; }
+
+@page { size: A4; margin: 10mm; }
+
+@media print {
+    :root { background: white; }
+    .ats-actions { display: none; }
+    .ats-page { width: auto; margin: 0; padding: 0; box-shadow: none; }
+    section, article, h2 { break-inside: avoid; }
+}
+
+@media (max-width: 600px) {
+    .ats-page { width: 100%; margin: 0; padding: 1.2rem; box-shadow: none; }
+    h1 { font-size: 1.55rem; }
+}
