@@ -1,0 +1,11 @@
+{
+  "name": "jomusumba",
+  "version": "1.0.0",
+  "description": "Portfolio professionnel de Jonathan Musumba",
+  "main": "index.html",
+  "scripts": {
+    "test": "npm run check",
+    "check": "node --check script.js && node tools/check-project.mjs"
+  },
+  "private": true
+}
