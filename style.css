@@ -483,6 +483,19 @@ button:focus-visible {
     z-index: 1;
 }
 
+/* Sur ordinateur, la photo accompagne le haut du texte au lieu de rester
+   centrée sur toute sa hauteur. La marge conserve un alignement naturel
+   avec l'introduction sans la coller au titre. */
+@media (min-width: 993px) {
+    .hero-content {
+        align-items: flex-start;
+    }
+
+    .hero-image {
+        margin-top: clamp(2.5rem, 7vh, 4.5rem);
+    }
+}
+
 .hero-image {
     position: relative;
     width: 260px;
