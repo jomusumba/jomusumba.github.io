@@ -132,6 +132,10 @@ Microsoft Office support, management software development, website administratio
 <br>
 🤝 **Volunteer** - Amnesty International
 
+## 🎓 Education
+
+**BAC +4 in Software Engineering** — Université Protestante de Lubumbashi *(in progress)*
+
 ## 🎓 Certifications
 
 ✅ Python - Udemy  

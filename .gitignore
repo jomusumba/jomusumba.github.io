@@ -38,6 +38,3 @@ config/secret.js
 .cache/
 *.cache
 
-# Fichiers textes
-*.txt
-

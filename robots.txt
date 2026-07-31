@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jomusumba.me/sitemap.xml
+Sitemap: https://jomusumba.me/sitemap-images.xml

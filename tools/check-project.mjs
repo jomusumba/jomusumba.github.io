@@ -28,5 +28,9 @@ for (const text of requiredAtdiText) {
   if (!atdiSources.some((source) => source.toLowerCase().includes(text.toLowerCase()))) errors.push(`Information ATDI manquante: ${text}`);
 }
 
+const indexSource = await readFile(resolve(root, 'index.html'), 'utf8');
+if (!indexSource.includes('images/atdi.png')) errors.push('Le logo ATDI n’est pas intégré à la page principale.');
+if (!atdiSources.some((source) => source.includes('BAC +4'))) errors.push('Le niveau BAC +4 n’est pas renseigné.');
+
 if (errors.length) { console.error(errors.join('\n')); process.exitCode = 1; }
 else console.log(`OK — ${pages.length} pages contrôlées, liens locaux et données structurées valides.`);
