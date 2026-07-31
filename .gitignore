@@ -38,3 +38,5 @@ config/secret.js
 .cache/
 *.cache
 
+# Fichiers locaux de configuration et de connaissance JOAI
+JOAI_*.txt
