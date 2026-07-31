@@ -30,6 +30,8 @@ for (const text of requiredAtdiText) {
 
 const indexSource = await readFile(resolve(root, 'index.html'), 'utf8');
 if (!indexSource.includes('images/atdi.png')) errors.push('Le logo ATDI n’est pas intégré à la page principale.');
+if (!indexSource.includes('images/og-jonathan-musumba.jpg')) errors.push('L’image Open Graph horizontale n’est pas intégrée.');
+if (!indexSource.includes('data-manage-consent')) errors.push('Le bouton de gestion du consentement est absent.');
 if (!atdiSources.some((source) => source.includes('BAC +4'))) errors.push('Le niveau BAC +4 n’est pas renseigné.');
 
 if (errors.length) { console.error(errors.join('\n')); process.exitCode = 1; }

@@ -44,7 +44,19 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!action) return;
         localStorage.setItem('third-party-consent', action === 'accept' ? 'accepted' : 'refused');
         consentPanel.hidden = true;
-        if (action === 'accept') loadThirdPartyServices();
+        if (action === 'accept') {
+            loadThirdPartyServices();
+        } else if (window.__thirdPartyServicesLoaded) {
+            window.location.reload();
+        }
+    });
+
+    document.querySelector('[data-manage-consent]')?.addEventListener('click', () => {
+        localStorage.removeItem('third-party-consent');
+        if (consentPanel) {
+            consentPanel.hidden = false;
+            consentPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
     });
 
     // ===== NAVIGATION =====

@@ -264,7 +264,7 @@
             line-height: 1.5;
         }
 
-        .cv-list li::before {
+.cv-list li::before {
             content: '';
             position: absolute;
             left: 0;
@@ -273,7 +273,14 @@
             height: 5px;
             border-radius: 50%;
             background: var(--cv-accent);
-        }
+}
+
+.cv-confidentiality {
+    margin-top: 0.65rem;
+    color: var(--cv-text-muted);
+    font-size: 0.72rem;
+    font-style: italic;
+}
 
         /* ===== CV TAGS ===== */
         .cv-tags {

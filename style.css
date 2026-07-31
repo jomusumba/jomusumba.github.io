@@ -1907,6 +1907,17 @@ button:focus-visible {
     gap: 0.6rem;
 }
 
+.exp-confidentiality {
+    margin-top: 0.75rem;
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.exp-confidentiality i {
+    color: var(--primary-color);
+}
+
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: none;
@@ -2070,6 +2081,24 @@ footer {
 }
 
 .footer-text i {
+    color: var(--primary-color);
+}
+
+.footer-privacy-button {
+    display: block;
+    margin: 0.75rem auto 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 0.78rem;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer-privacy-button:hover,
+.footer-privacy-button:focus-visible {
     color: var(--primary-color);
 }
 
