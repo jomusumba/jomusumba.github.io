@@ -23,7 +23,7 @@ for (const page of pages) {
 }
 
 const requiredAtdiText = ['Microsoft Office', 'logiciels de gestion', 'administration et mise à jour du site web', 'mise en réseau'];
-const atdiSources = await Promise.all(['index.html', 'cv.html', 'JOAI_KNOWLEDGE_BASE.txt'].map((file) => readFile(resolve(root, file), 'utf8')));
+const atdiSources = await Promise.all(['index.html', 'cv.html'].map((file) => readFile(resolve(root, file), 'utf8')));
 for (const text of requiredAtdiText) {
   if (!atdiSources.some((source) => source.toLowerCase().includes(text.toLowerCase()))) errors.push(`Information ATDI manquante: ${text}`);
 }

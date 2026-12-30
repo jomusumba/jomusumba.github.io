@@ -19,7 +19,7 @@
 💼 **CEO & Founder** of [EJYISOFT](https://ejyisoft.onrender.com)  
 🌍 Based in **Lubumbashi, DR Congo**  
 💡 Passionate about **AI, ML, and innovative tech solutions**  
-📱 Community Manager for **Les Pépites de la RDC** YouTube channel
+📱 Former Community Manager for the **Les Pépites de la RDC** YouTube channel
 
 ## 🛠️ Tech Stack
 
@@ -111,16 +111,17 @@ Mobile marketplace app for buying and trading goods/services in DR Congo
 
 ## 💼 Professional Experience
 
-💻 **IT Specialist** - ATDI (Action pour le Développement et le Travail Intégral) *(July 2026 - Present)*  
+💻 **Principal IT Specialist** - ATDI (Action pour le Travail et le Développement Intégral) *(July - September 2026)*<br>
 Microsoft Office support, management software development, website administration, equipment networking and IT maintenance.  
+<br>
+🎓 **BAC 4 Intern** - ATDI (Action pour le Travail et le Développement Intégral) *(November 2026)*<br>
 <br>
 🏢 **CEO & Founder** - [EJYISOFT](https://ejyisoft.onrender.com) *(2025 - Present)*  
 <br>
-📺 **Community Manager** - [Les Pépites de la RDC](https://youtube.com/@pepiterdc?si=hmgoFa8UY8XOE89m) *(2023 - Present)*
+📺 **Community Manager** - [Les Pépites de la RDC](https://youtube.com/@pepiterdc?si=hmgoFa8UY8XOE89m) *(2023 - September 2026)*
 <br>
 📺 **Community Manager** - [AFRO-SOUL LAB](https://youtube.com/@afrosoulab?si=-3qxrhXD5-dlgABi)
 <br>
-📺 **Community Manager** - [SmartCode Community](https://facebook.com/smartcodecommunity) *(2025 - Present)*
 <br>
 💻 **Developer Intern** - DRHKAT *(Academic Stage BAC 1 and BAC 3)*
 <br>

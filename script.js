@@ -220,7 +220,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     if (typingText) {
         const texts = [
-            "Informaticien chez ATDI 🤝",
+            "Expérience chez ATDI 🤝",
             "Développeur Desktop (Python) 🐍",
             "Développeur Mobile (Flutter) 📱",
             "Spécialiste IA & Machine Learning 🤖",
