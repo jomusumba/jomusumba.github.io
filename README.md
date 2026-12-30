@@ -69,7 +69,7 @@
 
 ## 🎯 Current Focus
 
-🔭 **Currently working on:** *BETAI* - An AI-powered football prediction mobile app  
+🔭 **Current focus:** a dubbing project at EJYISOFT; BETAI is available on Google Play and the web<br>
 🌱 **Learning:** Advanced Machine Learning and Mobile development.  
 👯 **Open to collaborate on:** AI/ML projects, Flutter apps, and open-source initiatives  
 💬 **Ask me about:** Python, Flutter, AI, Chatbots, Firebase, and Supabase  
@@ -92,6 +92,12 @@
 ### 🤖 BETAI
 AI-powered mobile application for football match predictions using Machine Learning
 - **Tech:** Flutter, Python, TensorFlow, Firebase
+- **Status:** ✅ Available
+- **Web:** [betai-app.com](https://betai-app.com)
+- **Google Play:** [Download BETAI](https://play.google.com/store/apps/details?id=com.ejyisoft.betai)
+
+### 🎙️ Dubbing Project
+An EJYISOFT project currently in development.
 - **Status:** 🚧 In Development
 
 ### 🏫 GSchool
@@ -102,7 +108,7 @@ Open-source school management system for student enrollment and payment tracking
 ### 💬 UPLBOT
 Intelligent chatbot for Université Protestante de Lubumbashi
 - **Tech:** Python, NLP, AI
-- **Status:** ✅ Deployed
+- **Status:** 🚧 In Development
 
 ### 📱 RDCDEAL
 Mobile marketplace app for buying and trading goods/services in DR Congo

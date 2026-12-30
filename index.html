@@ -140,7 +140,7 @@
           "position": 1,
           "name": "UPLBot",
           "applicationCategory": "Chatbot IA",
-          "description": "Chatbot IA pour répondre aux questions fréquentes des étudiants de l'UPL, Université Protestante de Lubumbashi.",
+          "description": "Chatbot IA en développement pour répondre aux questions fréquentes des étudiants de l'UPL, Université Protestante de Lubumbashi.",
           "creator": { "@id": "https://jomusumba.me/#person" }
         },
         {
@@ -149,6 +149,7 @@
           "name": "BETAI",
           "applicationCategory": "Application mobile IA",
           "description": "Application mobile de prédiction par intelligence artificielle.",
+          "url": "https://betai-app.com",
           "creator": { "@id": "https://jomusumba.me/#person" }
         },
         {
@@ -818,12 +819,13 @@
                 <h2 class="section-title" data-text="Projets">
                     <i class="fas fa-project-diagram"></i> Mes Projets
                 </h2>
-                <p class="section-note">Statut : projets logiciels en prototype ou en cours (pas en production).</p>
+                <p class="section-note">BETAI est disponible sur Google Play et sur le web. D'autres projets sont en cours de développement ou en prototype.</p>
                 <div class="project-filters">
                     <button class="filter-btn active" data-filter="all">Tous</button>
                     <button class="filter-btn" data-filter="mobile">Mobile</button>
                     <button class="filter-btn" data-filter="desktop">Desktop</button>
                     <button class="filter-btn" data-filter="ia">IA</button>
+                    <button class="filter-btn" data-filter="media">Média</button>
                     <button class="filter-btn" data-filter="web">Web</button>
                     <button class="filter-btn" data-filter="community">Community</button>
                 </div>
@@ -832,17 +834,25 @@
                         <div class="project-image">
                             <img src="images/betai.webp" alt="BETAI — Application mobile de prédiction de football par IA" loading="lazy" decoding="async" width="633" height="612">
                             <div class="project-overlay">
-                                <span class="project-status">En cours</span>
+                                <span class="project-status">Disponible</span>
                             </div>
                         </div>
                         <div class="project-content">
                             <div class="project-badges">
                                 <span class="badge">IA</span>
                                 <span class="badge">Mobile</span>
-                                <span class="badge">En cours</span>
+                                <span class="badge">Disponible</span>
                             </div>
                             <h3>BETAI</h3>
                             <p>Application mobile de prédiction de résultats de football basée sur l'IA.</p>
+                            <div class="project-links" role="group" aria-label="Liens vers BETAI">
+                                <a class="project-link" href="https://betai-app.com" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-globe"></i> Site web
+                                </a>
+                                <a class="project-link" href="https://play.google.com/store/apps/details?id=com.ejyisoft.betai" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-google-play"></i> Google Play
+                                </a>
+                            </div>
                             <div class="project-meta">
                                 <p><strong>Problème :</strong> Manque d'outils fiables pour analyser les matchs.</p>
                                 <p><strong>Solution :</strong> Modèles ML pour prédire les tendances.</p>
@@ -853,6 +863,23 @@
                                 <span><i class="fas fa-brain"></i> IA/ML</span>
                                 <span><i class="fab fa-python"></i> Python</span>
                             </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="media">
+                        <div class="project-image">
+                            <img src="images/ejyisoft.webp" alt="Logo d'EJYISOFT, entreprise portant le projet de doublage" loading="lazy" decoding="async" width="211" height="228">
+                            <div class="project-overlay">
+                                <span class="project-status">En développement</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-badges">
+                                <span class="badge">EJYISOFT</span>
+                                <span class="badge">En développement</span>
+                            </div>
+                            <h3>Projet de doublage</h3>
+                            <p>Projet en cours de développement au sein d'EJYISOFT.</p>
                         </div>
                     </div>
 
@@ -916,22 +943,17 @@
                         <div class="project-image">
                             <img src="images/uplbot.webp" alt="UPLBot — Chatbot IA pour l'Université Protestante de Lubumbashi" loading="lazy" decoding="async" width="1024" height="865">
                             <div class="project-overlay">
-                                <span class="project-status">Prototype</span>
+                                <span class="project-status">En développement</span>
                             </div>
                         </div>
                         <div class="project-content">
                             <div class="project-badges">
                                 <span class="badge">Chatbot</span>
                                 <span class="badge">IA</span>
-                                <span class="badge">Prototype</span>
+                                <span class="badge">En développement</span>
                             </div>
                             <h3>UPLBot</h3>
-                            <p>Chatbot intelligent pour l'Université Protestante de Lubumbashi.</p>
-                            <div class="project-meta">
-                                <p><strong>Problème :</strong> Questions récurrentes des étudiants.</p>
-                                <p><strong>Solution :</strong> Réponses automatisées via NLP.</p>
-                                <p><strong>Impact :</strong> Support rapide 24/7.</p>
-                            </div>
+                            <p>Chatbot en développement pour l'Université Protestante de Lubumbashi.</p>
                             <div class="project-tech">
                                 <span><i class="fas fa-robot"></i> Chatbot</span>
                                 <span><i class="fab fa-python"></i> Python</span>
@@ -1062,11 +1084,8 @@
                             <span class="badge">IA</span>
                             <span class="badge">Chatbot</span>
                         </div>
-                        <h3>UPLBot - Support étudiant 24/7</h3>
-                        <p><strong>Contexte :</strong> Beaucoup de questions répétitives des étudiants.</p>
-                        <p><strong>Rôle :</strong> Conception, NLP, déploiement.</p>
-                        <p><strong>Actions :</strong> Construction des intents, base de connaissances, tests.</p>
-                        <p><strong>Résultats :</strong> -60% de questions répétitives et réponses en &lt; 1 min.</p>
+                        <h3>UPLBot - Chatbot étudiant en développement</h3>
+                        <p>Projet de chatbot en cours de développement pour les étudiants de l'Université Protestante de Lubumbashi.</p>
                         <div class="case-tags">
                             <span><i class="fab fa-python"></i> Python</span>
                             <span><i class="fas fa-brain"></i> NLP</span>
