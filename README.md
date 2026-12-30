@@ -100,6 +100,11 @@ AI-powered mobile application for football match predictions using Machine Learn
 An EJYISOFT project currently in development.
 - **Status:** 🚧 In Development
 
+### 📦 Mobile Stock Management App
+React Native application created for the Mobile Programming exam.
+- **Tech:** React Native
+- **Status:** Open-source release planned
+
 ### 🏫 GSchool
 Open-source school management system for student enrollment and payment tracking
 - **Tech:** Python, MySQL

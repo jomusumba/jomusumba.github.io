@@ -1436,6 +1436,15 @@ button:focus-visible {
     transition: transform 0.5s ease;
 }
 
+.project-image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--surface-color), var(--card-bg));
+    color: var(--primary-color);
+    font-size: 4rem;
+}
+
 .project-card:hover .project-image img {
     transform: scale(1.08);
 }
