@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experiments and prototypes by Jonathan Musumba in software, AI, and mobile development.">
+    <meta name="robots" content="index, follow">
+    <title>Labs | Jonathan Musumba</title>
+    <link rel="canonical" href="https://jomusumba.dev/en/labs.html">
+    <link rel="alternate" hreflang="fr" href="https://jomusumba.dev/labs.html">
+    <link rel="alternate" hreflang="en" href="https://jomusumba.dev/en/labs.html">
+    <link rel="alternate" hreflang="x-default" href="https://jomusumba.dev/labs.html">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .english-simple-nav .nav-menu { display: flex; flex-wrap: wrap; }
+        @media (max-width: 992px) {
+            .english-simple-nav .nav-container { height: auto; min-height: 70px; padding-block: 0.6rem; }
+            .english-simple-nav .nav-menu { display: flex; justify-content: flex-end; background: transparent; border: 0; }
+            .english-simple-nav .nav-menu li:nth-child(n + 3) { display: none; }
+            .english-simple-nav .nav-actions .nav-cta { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <nav id="mainNav" class="english-simple-nav" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">JM</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Portfolio</a></li>
+                <li><a href="cv.html">Resume</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="../labs.html" hreflang="fr" lang="fr" aria-label="Voir les Labs en français">FR</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cv.html" class="nav-cta">Resume</a>
+                <a href="../labs.html" class="nav-language" hreflang="fr" lang="fr" aria-label="Voir les Labs en français">FR</a>
+                <button class="theme-toggle" type="button" aria-label="Change theme"><i class="fas fa-moon" aria-hidden="true"></i></button>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1 class="section-title"><i class="fas fa-flask" aria-hidden="true"></i> Labs</h1>
+                <p class="text-center">Small experiments, prototypes, and ideas by Jonathan Musumba in software, AI, chatbots, and mobile development.</p>
+                <div class="case-grid" style="margin-top: 2rem;">
+                    <article class="case-card"><h2>AI mini dashboard</h2><p>A simple analytics dashboard prototype for machine-learning models.</p><p><strong>Status:</strong> Exploration</p></article>
+                    <article class="case-card"><h2>FAQ chatbot</h2><p>A lightweight chatbot concept for answering recurring questions, related to UPLBot.</p><p><strong>Status:</strong> Prototype</p></article>
+                    <article class="case-card"><h2>React Native inventory app</h2><p>Mobile Programming exam project; an open-source release is planned.</p><p><strong>Status:</strong> Open source planned</p></article>
+                </div>
+                <p class="text-center" style="margin-top: 2rem;"><a href="index.html#contact" class="btn btn-primary">Discuss a project</a></p>
+            </div>
+        </section>
+    </main>
+    <footer><div class="footer-content"><p>Jonathan Musumba · <a href="index.html">Portfolio</a> · <a href="privacy.html">Privacy policy</a> · <a href="../labs.html" hreflang="fr" lang="fr">Version française</a></p></div></footer>
+    <div id="toast" class="toast" aria-live="polite"></div>
+    <script src="../script.js"></script>
+</body>
+</html>

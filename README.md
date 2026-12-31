@@ -115,11 +115,6 @@ Intelligent chatbot for Université Protestante de Lubumbashi
 - **Tech:** Python, NLP, AI
 - **Status:** 🚧 In Development
 
-### 📱 RDCDEAL
-Mobile marketplace app for buying and trading goods/services in DR Congo
-- **Tech:** Flutter, Firebase
-- **Status:** ✅ Deployed
-
 ## 💼 Professional Experience
 
 💻 **Principal IT Specialist** - ATDI (Action pour le Travail et le Développement Intégral) *(July - September 2026)*<br>
@@ -167,7 +162,7 @@ Microsoft Office support, management software development, website administratio
   [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@jomusumba)
   [![Threads](https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@jomusumba)
   
-  **Website:** [jomusumba](https://jomusumba.me)
+  **Website:** [jomusumba](https://jomusumba.dev)
   
 </div>
 

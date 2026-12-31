@@ -167,20 +167,42 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    // Mode neon toggle + toast notification
+    // Theme cycle: dark, light, then neon.
     const themeToggles = document.querySelectorAll('.theme-toggle');
     const toastEl = document.getElementById('toast');
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme === 'neon') {
-        document.body.classList.add('neon');
+    const themes = ['dark', 'light', 'neon'];
+    const themeIcons = { dark: 'fa-moon', light: 'fa-sun', neon: 'fa-bolt' };
+    const themeLabels = document.documentElement.lang === 'en'
+        ? { dark: 'dark', light: 'light', neon: 'neon' }
+        : { dark: 'sombre', light: 'clair', neon: 'néon' };
+
+    function applyTheme(theme) {
+        document.body.classList.toggle('light', theme === 'light');
+        document.body.classList.toggle('neon', theme === 'neon');
+        themeToggles.forEach(toggle => {
+            const icon = toggle.querySelector('i');
+            if (icon) icon.className = `fas ${themeIcons[theme]}`;
+            const label = document.documentElement.lang === 'en'
+                ? `Theme: ${themeLabels[theme]}. Activate to change theme.`
+                : `Thème ${themeLabels[theme]}. Activer pour changer de thème.`;
+            toggle.setAttribute('aria-label', label);
+            toggle.setAttribute('title', label);
+        });
     }
+
+    const savedTheme = localStorage.getItem('theme');
+    let activeTheme = themes.includes(savedTheme) ? savedTheme : 'dark';
+    applyTheme(activeTheme);
+
     themeToggles.forEach(toggle => {
         toggle.addEventListener('click', () => {
-            document.body.classList.toggle('neon');
-            const isNeon = document.body.classList.contains('neon');
-            localStorage.setItem('theme', isNeon ? 'neon' : 'default');
-            themeToggles.forEach(btn => btn.setAttribute('aria-pressed', isNeon ? 'true' : 'false'));
-            showToast(isNeon ? 'Mode Neon activé ⚡' : 'Mode par défaut activé ☀️');
+            activeTheme = themes[(themes.indexOf(activeTheme) + 1) % themes.length];
+            localStorage.setItem('theme', activeTheme);
+            applyTheme(activeTheme);
+            const messages = document.documentElement.lang === 'en'
+                ? { dark: 'Dark theme enabled 🌙', light: 'Light theme enabled ☀️', neon: 'Neon theme enabled ⚡' }
+                : { dark: 'Mode sombre activé 🌙', light: 'Mode clair activé ☀️', neon: 'Mode néon activé ⚡' };
+            showToast(messages[activeTheme]);
         });
     });
 
@@ -219,14 +241,23 @@ document.addEventListener('DOMContentLoaded', () => {
     const typingText = document.querySelector('.typing-text');
     
     if (typingText) {
-        const texts = [
-            "Expérience chez ATDI 🤝",
-            "Développeur Desktop (Python) 🐍",
-            "Développeur Mobile (Flutter) 📱",
-            "Spécialiste IA & Machine Learning 🤖",
-            "Créateur de Chatbots 💬",
-            "CEO d'EJYISOFT 🚀"
-        ];
+        const texts = document.documentElement.lang === 'en'
+            ? [
+                "Software developer 🧑‍💻",
+                "Desktop developer (Python) 🐍",
+                "Mobile developer (Flutter) 📱",
+                "AI & Machine Learning 🤖",
+                "Chatbot creator 💬",
+                "Founder & CEO of EJYISOFT 🚀"
+            ]
+            : [
+                "Expérience chez ATDI 🤝",
+                "Développeur Desktop (Python) 🐍",
+                "Développeur Mobile (Flutter) 📱",
+                "Spécialiste IA & Machine Learning 🤖",
+                "Créateur de Chatbots 💬",
+                "CEO d'EJYISOFT 🚀"
+            ];
 
         let textIndex = 0;
         let charIndex = 0;
